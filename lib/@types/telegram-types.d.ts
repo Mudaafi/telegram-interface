@@ -70,7 +70,7 @@ export interface TeleMessage {
     forward_signature?: string;
     forward_sender_name?: string;
     forward_date?: number;
-    reply_to_message?: TeleMessage;
+    reply_to_message?: Omit<TeleMessage, 'reply_to_message'>;
     via_bot?: TeleUser;
     edit_date?: number;
     media_group_id?: string;
